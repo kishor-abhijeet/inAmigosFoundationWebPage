@@ -1,0 +1,370 @@
+/* General Typography */
+body {
+    font-family: 'Inter', sans-serif;
+    margin: 0;
+    padding: 0;
+}
+
+/* Navbar Styling */
+.navbar {
+    padding: 1rem 2rem;
+    background: white;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+}
+
+.navbar-brand {
+    font-weight: 800;
+    color: #1e88e5 !important;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.nav-link {
+    color: #555 !important;
+    font-weight: 500;
+    margin: 0 10px;
+}
+
+.btn-donate {
+    background-color: #2196f3;
+    color: white;
+    border-radius: 8px;
+    padding: 8px 24px;
+    font-weight: 600;
+    transition: 0.3s;
+    border: none;
+}
+
+.btn-donate:hover {
+    background-color: #1976d2;
+    color: white;
+}
+
+/* Hero Section */
+.hero-section {
+    position: relative;
+    height: 90vh;
+    min-height: 600px;
+    display: flex;
+    align-items: center;
+    color: white;
+    /* Referencing your specific image file */
+    background: linear-gradient(rgba(0,0,0,0.3), rgba(0,0,0,0.3)), 
+                url('images/landingbackground.png');
+    background-size: cover;
+    background-position: center;
+}
+
+.badge-empower {
+    background: rgba(255, 255, 255, 0.15);
+    backdrop-filter: blur(8px);
+    -webkit-backdrop-filter: blur(8px);
+    border: 1px solid rgba(255,255,255,0.3);
+    border-radius: 50px;
+    padding: 8px 20px;
+    font-size: 0.85rem;
+    margin-bottom: 25px;
+    display: inline-block;
+    letter-spacing: 0.5px;
+}
+
+.hero-title {
+    font-size: clamp(2.5rem, 6vw, 4.5rem);
+    font-weight: 800;
+    line-height: 1.1;
+    margin-bottom: 1.5rem;
+}
+
+.hero-title span {
+    color: #42a5f5;
+}
+
+.hero-text {
+    font-size: 1.15rem;
+    max-width: 550px;
+    margin-bottom: 2.5rem;
+    line-height: 1.6;
+    opacity: 0.95;
+}
+
+/* Hero Action Buttons */
+.btn-volunteer {
+    background-color: #2196f3;
+    border: none;
+    color: white;
+    padding: 14px 32px;
+    border-radius: 50px;
+    font-weight: 600;
+    margin-right: 15px;
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    transition: transform 0.2s;
+}
+
+.btn-volunteer:hover {
+    background-color: #1e88e5;
+    transform: translateY(-2px);
+    color: white;
+}
+
+.btn-success-stories {
+    background-color: white;
+    border: none;
+    color: #333;
+    padding: 14px 32px;
+    border-radius: 50px;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+.btn-success-stories:hover {
+    background-color: #f0f0f0;
+    transform: translateY(-2px);
+}
+.small-logo {
+    width: 50px;       /* Set a specific width */
+    height: auto;      /* Keep the proportions correct */
+    object-fit: contain; 
+}
+
+/* About Section Styling */
+.about-section {
+    background-color: #ffffff;
+    padding: 80px 0;
+}
+
+.heading-line {
+    width: 50px;
+    height: 4px;
+    background-color: #2196f3;
+    margin-top: 10px;
+    border-radius: 2px;
+}
+
+.about-img-container img {
+    width: 100%;
+    height: auto;
+    /* This matches the soft shadow/border in your image */
+    border: 8px solid white;
+    box-shadow: 0 20px 40px rgba(0,0,0,0.1) !important;
+}
+
+/* Icon Box Styling */
+.feature-icon {
+    width: 50px;
+    height: 50px;
+    min-width: 50px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 12px;
+    font-size: 1.5rem;
+}
+
+/* Light Background Colors for Icons */
+.bg-light-blue {
+    background-color: #e3f2fd;
+}
+
+.bg-light-green {
+    background-color: #e8f5e9;
+}
+
+.bg-light-purple {
+    background-color: #f3e5f5; /* Adjusted to a soft lavender/blue */
+}
+
+/* Section Title Typography */
+.section-heading h2 {
+    font-size: 2.5rem;
+    color: #1a1a1a;
+}
+
+.about-features h5 {
+    font-size: 1.1rem;
+    color: #333;
+}
+/* --- Who We Are Section (Updated for Image Grid) --- */
+
+.about-grid-container {
+    padding-right: 15px; /* Adds space before the center column */
+}
+
+/* Base styling for all grid images */
+.grid-img-wrapper {
+    position: relative;
+    overflow: hidden;
+    /* Optional: Slight border to mimic the source image style */
+    border: 6px solid white; 
+    border-radius: 1rem; /* Bootstrap's rounded-4 */
+    transition: transform 0.3s ease;
+}
+
+/* Ensure images cover their container area without distortion */
+.grid-img-wrapper img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover; 
+}
+
+/* The signature floating shadow effect from your original design */
+.shadow-float {
+    box-shadow: 0 15px 35px rgba(0, 0, 0, 0.1) !important;
+}
+
+/* Hover effect: Subtle lift on the images */
+.grid-img-wrapper:hover {
+    transform: translateY(-5px);
+}
+
+/* The large image spans the full height of the stacked small images */
+.grid-img-wrapper.large-img {
+    height: 100%;
+    min-height: 350px; /* Ensures it doesn't get too small on mobile */
+}
+
+/* The small images need a defined aspect ratio to stack properly */
+.grid-img-wrapper:not(.large-img) {
+    aspect-ratio: 1 / 1; /* Makes them perfect squares */
+}
+
+
+/* --- Responsiveness (Mobile Tweaks) --- */
+
+@media (max-width: 991.98px) {
+    .about-grid-container {
+        padding-right: 0;
+        margin-bottom: 40px; /* Adds spacing between stacked columns */
+    }
+
+    .grid-img-wrapper.large-img {
+        min-height: 250px; /* Reduced minimum height for mobile */
+    }
+}
+
+/* --- REDUCED UNIFORM CARD SIZE --- */
+
+.project-card {
+    transition: transform 0.3s ease;
+    /* Decreased from 480px to 400px for a more compact look */
+    min-height: 400px; 
+    border-radius: 15px;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+    background-color: #fff;
+}
+
+.img-container {
+    /* Decreased from 220px to 160px to make the card shorter */
+    height: 160px; 
+    width: 100%;
+    overflow: hidden;
+    position: relative;
+}
+
+.project-card .card-img-top {
+    width: 100%;
+    height: 100%;
+    object-fit: cover; /* Keeps image looking sharp at the new height */
+}
+
+.card-body {
+    flex-grow: 1; 
+    padding: 1.25rem; /* Slightly reduced padding for a tighter look */
+}
+
+.project-card:hover {
+    transform: translateY(-5px);
+}
+
+/* Footer alignment remains the same */
+.card-footer {
+    border-top: 1px solid #f0f0f0 !important;
+    background-color: white !important;
+    padding: 1rem 1.25rem;
+}
+
+/* --- CTA Section --- */
+.cta-section {
+    background-color: #2196f3; /* Matching the blue from your image */
+    background-image: radial-gradient(circle at 10% 20%, rgba(255,255,255,0.05) 0%, transparent 20%);
+}
+
+.btn-cta-light {
+    background-color: white;
+    color: #2196f3;
+    padding: 12px 30px;
+    border-radius: 50px;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+.btn-cta-light:hover {
+    background-color: #f0f0f0;
+    color: #1976d2;
+}
+
+.btn-cta-outline {
+    background-color: transparent;
+    border: 2px solid white;
+    color: white;
+    padding: 12px 30px;
+    border-radius: 50px;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+.btn-cta-outline:hover {
+    background-color: white;
+    color: #2196f3;
+}
+
+/* --- Footer Section --- */
+.footer-section {
+    background-color: white;
+    border-top: 1px solid #f0f0f0;
+}
+
+.footer-links li {
+    margin-bottom: 12px;
+}
+
+.footer-links a {
+    text-decoration: none;
+    color: #6c757d;
+    font-size: 0.85rem;
+    transition: color 0.2s;
+}
+
+.footer-links a:hover {
+    color: #2196f3;
+}
+
+.social-icon {
+    width: 36px;
+    height: 36px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: #f8f9fa;
+    border-radius: 50%;
+    color: #333;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.social-icon:hover {
+    background-color: #2196f3;
+    color: white;
+}
+
+.footer-bottom-links a {
+    text-decoration: none;
+}
+
+.footer-bottom-links a:hover {
+    text-decoration: underline;
+}
